@@ -1,0 +1,8 @@
+# Carpetas a ignorar
+out
+../linkedin_data
+node_modules
+
+# Archivos temporales 
+*.json
+
