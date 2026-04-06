@@ -2,6 +2,7 @@
 out
 ../linkedin_data
 node_modules
+components/*
 
 # Archivos temporales 
 *.json
