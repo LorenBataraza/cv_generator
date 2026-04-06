@@ -1,0 +1,121 @@
+{
+  "name": "Lorenzo Cabrera",
+  "info": {
+    "label": "FPGA / Hardware Engineer",
+    "brief": "hola"
+  },
+  "contact": {
+    "email": "lorenzo.cabrera@ib.edu.ar",
+    "phone": "3414969695",
+    "website": "anashe"
+  },
+  "location": {
+    "city": "Buenos Aires",
+    "country": "AR"
+  },
+  "employment": {
+    "history": [
+      {
+        "employer": "Universidad",
+        "position": "Thesis — FPGA Verification Env",
+        "start": "2024",
+        "end": "2025",
+        "summary": "UVM testbench, agents, scoreboards, DPI-C integration"
+      },
+      {
+        "employer": "[empresa]",
+        "position": "FPGA Design Engineer (Internship)",
+        "start": "2023",
+        "end": "2024",
+        "summary": "RTL design in SystemVerilog, Vivado implementation flow"
+      }
+    ]
+  },
+  "education": {
+    "history": [
+      {
+        "institution": "[universidad]",
+        "studyType": "Ingeniería Electrónica",
+        "area": "Digital systems, FPGA, embedded, computer architecture",
+        "start": "2020",
+        "end": "2025"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "title": "AXI-Stream Oscilloscope",
+      "description": "Multi-event capture, slot-based BRAM, pre/post-trigger, SV",
+      "start": "2024",
+      "end": "2024"
+    },
+    {
+      "title": "Pipelined ALU / Mini CPU",
+      "description": "3-state FSM, combinational ALU, synchronous RAM",
+      "start": "2024",
+      "end": "2024"
+    },
+    {
+      "title": "UVM Verification Environment",
+      "description": "Functional coverage, scoreboards, DPI-C C++ predictor",
+      "start": "2025",
+      "end": "2025"
+    }
+  ],
+  "skills": {
+    "sets": [
+      {
+        "name": "UVM",
+        "skills": [
+          "Testbench arch",
+          "agents",
+          "coverage"
+        ]
+      },
+      {
+        "name": "Vivado / Xilinx",
+        "skills": [
+          "FPGA impl",
+          "P&R",
+          "timing closure"
+        ]
+      },
+      {
+        "name": "C / C++",
+        "skills": [
+          "DPI-C integration",
+          "algorithms"
+        ]
+      },
+      {
+        "name": "Python",
+        "skills": [
+          "Automation",
+          "scripting"
+        ]
+      },
+      {
+        "name": "TCL",
+        "skills": [
+          "DC Shell",
+          "Vivado batch scripting"
+        ]
+      },
+      {
+        "name": "Design Compiler",
+        "skills": [
+          "Logic synthesis",
+          "SkyWater 130nm"
+        ]
+      }
+    ]
+  },
+  "awards": [
+    {
+      "title": "[agregar premios]",
+      "date": "",
+      "awarder": "",
+      "summary": ""
+    }
+  ]
+}

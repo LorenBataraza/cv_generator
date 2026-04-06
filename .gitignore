@@ -1,9 +1,6 @@
 # Carpetas a ignorar
 out
-../linkedin_data
+linkedin_data
 node_modules
-components/*
-
-# Archivos temporales 
-*.json
+linkedin_to_components.py
 

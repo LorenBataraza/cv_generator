@@ -1,0 +1,147 @@
+{
+  "info": {
+    "name": "Lorenzo Cabrera",
+    "label": "FPGA / Hardware Engineer",
+    "email": "lorenzo.cabrera@ib.edu.ar",
+    "phone": "3414969695",
+    "website": "anashe",
+    "city": "Buenos Aires",
+    "country": "AR",
+    "summary": "hola"
+  },
+  "data": {
+    "experience": [
+      {
+        "id": "exp-1",
+        "title": "Thesis — FPGA Verification Env",
+        "org": "Universidad",
+        "dates": "2024–2025",
+        "desc": "UVM testbench, agents, scoreboards, DPI-C integration"
+      },
+      {
+        "id": "exp-2",
+        "title": "FPGA Design Engineer (Internship)",
+        "org": "[empresa]",
+        "dates": "2023–2024",
+        "desc": "RTL design in SystemVerilog, Vivado implementation flow"
+      }
+    ],
+    "education": [
+      {
+        "id": "edu-1",
+        "title": "Ingeniería Electrónica",
+        "org": "[universidad]",
+        "dates": "2020–2025",
+        "desc": "Digital systems, FPGA, embedded, computer architecture"
+      }
+    ],
+    "projects": [
+      {
+        "id": "proj-1",
+        "title": "AXI-Stream Oscilloscope",
+        "org": "",
+        "dates": "2024",
+        "desc": "Multi-event capture, slot-based BRAM, pre/post-trigger, SV"
+      },
+      {
+        "id": "proj-2",
+        "title": "Pipelined ALU / Mini CPU",
+        "org": "",
+        "dates": "2024",
+        "desc": "3-state FSM, combinational ALU, synchronous RAM"
+      },
+      {
+        "id": "proj-3",
+        "title": "UVM Verification Environment",
+        "org": "",
+        "dates": "2025",
+        "desc": "Functional coverage, scoreboards, DPI-C C++ predictor"
+      },
+      {
+        "id": "proj-4",
+        "title": "DC Shell Synthesis Scripts",
+        "org": "",
+        "dates": "2025",
+        "desc": "TCL, SkyWater 130nm, timing + area constraints"
+      }
+    ],
+    "skills": [
+      {
+        "id": "sk-1",
+        "title": "SystemVerilog / Verilog",
+        "org": "",
+        "dates": "",
+        "desc": "RTL design, simulation, synthesis"
+      },
+      {
+        "id": "sk-2",
+        "title": "UVM",
+        "org": "",
+        "dates": "",
+        "desc": "Testbench arch, agents, coverage"
+      },
+      {
+        "id": "sk-3",
+        "title": "Vivado / Xilinx",
+        "org": "",
+        "dates": "",
+        "desc": "FPGA impl, P&R, timing closure"
+      },
+      {
+        "id": "sk-4",
+        "title": "C / C++",
+        "org": "",
+        "dates": "",
+        "desc": "DPI-C integration, algorithms"
+      },
+      {
+        "id": "sk-5",
+        "title": "Python",
+        "org": "",
+        "dates": "",
+        "desc": "Automation, scripting"
+      },
+      {
+        "id": "sk-6",
+        "title": "TCL",
+        "org": "",
+        "dates": "",
+        "desc": "DC Shell, Vivado batch scripting"
+      },
+      {
+        "id": "sk-7",
+        "title": "Design Compiler",
+        "org": "",
+        "dates": "",
+        "desc": "Logic synthesis, SkyWater 130nm"
+      }
+    ],
+    "awards": [
+      {
+        "id": "aw-1",
+        "title": "[agregar premios]",
+        "org": "",
+        "dates": "",
+        "desc": ""
+      }
+    ]
+  },
+  "profiles": {
+    "fpga_specialist": {
+      "aw-1": true,
+      "exp-1": true,
+      "exp-2": true,
+      "edu-1": true,
+      "proj-3": true,
+      "proj-2": true,
+      "proj-1": true,
+      "sk-2": true,
+      "sk-3": true,
+      "sk-4": true,
+      "sk-5": true,
+      "sk-6": true,
+      "sk-7": true
+    },
+    "academia": {}
+  }
+}
